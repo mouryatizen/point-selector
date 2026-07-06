@@ -1,0 +1,25 @@
+[general]
+name=Point Selector
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Selects all point features between two user-selected points based on the natural alphanumeric sorting of a chosen attribute field.
+version=1.0.0
+author=MOURYA ACHAR
+email=
+
+about=Point Selector is a QGIS plugin designed to help users quickly select a range of point features between two chosen points. The plugin sorts features using a natural alphanumeric sort order and selects every feature between the start and end points, inclusive.
+
+tracker=
+repository=
+homepage=
+icon=icon.png
+
+experimental=False
+deprecated=False
+
+tags=selection,points,gis,qgis,range,natural sort,spatial
+
+category=Vector
+
+server=False
+hasProcessingProvider=False
